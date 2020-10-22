@@ -47,8 +47,9 @@ TEE Mining
 
 [Youtube](https://www.youtube.com/channel/UCzm2tq2-1geDURldGCG6rpA/videos?view_as=subscriber)
 
-🙋‍♀️🙋‍♂️La Community
-**China**
+🙋‍♀️🙋‍♂️L**a Community **
+
+**In Cina**
 [Per Nazione](https://mp.weixin.qq.com/s/ovxxQ08-IXHI1vBic7TM_Q)
 
 [Yangtze River Delta](https://mp.weixin.qq.com/s/_kmmILJotduLH9tklSuQSw)
