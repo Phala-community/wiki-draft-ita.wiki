@@ -1,4 +1,4 @@
-💻Phala Network
+💻**Phala Network**
 
 [Sito ufficiale](https://phala.network/) 
 
@@ -12,7 +12,7 @@ TEE Mining
 
 [Programma Phala Watchman ](https://github.com/users/Antoniaiaiaiaia/projects/2)
 
-📗Informazioni
+📗**Informazioni**
 
 [Tech Whitepaper](https://files.phala.network/phala-paper.pdf)
 
@@ -28,27 +28,39 @@ TEE Mining
 
 [Dispositivi che suportano l'SGX](https://shimo.im/sheets/3D3vHyGCRgDGWHGg/)
 
-🎴Collegamenti
+🎴**Collegamenti**
 [Forum](https://forum.phala.network/)
+
 [Account ufficiale Wechat](https://mp.weixin.qq.com/s/w92n5qczoAvSt4AK2njZXg)
+
 [Bihu](https://m.bihu.com/article/1529461838?i=27j8xl&c=1&s=1FvsTk)
+
 [Bilibili](https://space.bilibili.com/518994760?from=search&seid=14275084505874299272)
+
 [Twitter](https://twitter.com/PhalaNetwork)
+
 [Medium](https://medium.com/phala-network)
+
 [Telegram](https://t.me/phalanetwork)
+
 [Discord](https://discord.gg/zzhfUjU)
+
 [Youtube](https://www.youtube.com/channel/UCzm2tq2-1geDURldGCG6rpA/videos?view_as=subscriber)
 
 🙋‍♀️🙋‍♂️La Community
 **China**
-Per Nazione
-Yangtze River Delta
-Central China
-Southern China
-Sichuan and Chongqing
+[Per Nazione](https://mp.weixin.qq.com/s/ovxxQ08-IXHI1vBic7TM_Q)
 
-Internazionale
-Gruppo Internazionale
-Russia
-Italia
-Bangladesh
+[Yangtze River Delta](https://mp.weixin.qq.com/s/_kmmILJotduLH9tklSuQSw)
+
+[Central China](https://mp.weixin.qq.com/s/oMq6-uGVYYG_dvJqQw1Dwg)
+
+[Southern China](https://mp.weixin.qq.com/s/oMq6-uGVYYG_dvJqQw1Dwg)
+
+[Sichuan and Chongqing](https://mp.weixin.qq.com/s/oMq6-uGVYYG_dvJqQw1Dwg)
+
+**Internazionale**
+[Gruppo Internazionale](https://t.me/phalanetwork)
+[Russia](https://t.me/PhalaRussian)
+[Italia](https://t.me/phalaitalia)
+[Bangladesh](https://t.me/phalabangladesh)
