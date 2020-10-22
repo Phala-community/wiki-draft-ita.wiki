@@ -15,33 +15,32 @@ TEE Mining
 📗Informazioni
 
 [Tech Whitepaper](https://files.phala.network/phala-paper.pdf)
-Whitepaper Economico
 
-Il team
+[Whitepaper Economico](https://files.phala.network/phala-token-economics-en.pdf)
 
-Le Phala Weekly
+[Il team](https://github.com/Phala-community/wiki-draft-EN/wiki/Phala-Network-Contributor)
 
-Video
+[Le Phala Weekly](https://medium.com/phala-network/tagged/updates)
 
-La guida al test SGX per la scheda madre
+[La guida al test SGX per la scheda madre](https://github.com/Phala-community/wiki-draft-EN/wiki/A-Guidebook-to-Motherboard-SGX-Test)
 
-CPU che supportano i settaggi SGX
+[CPU che supportano i settaggi SGX](https://github.com/Phala-community/wiki-draft-EN/wiki/CPUs-which-support-SGX-settings)
 
-Dispositivi che supportano l'SGX
+[Dispositivi che suportano l'SGX](https://shimo.im/sheets/3D3vHyGCRgDGWHGg/)
 
 🎴Collegamenti
-Forum
-Account ufficiale Wechat
-Bihu
-Bilibili
-Twitter
-Medium
-Telegram
-Discord
-Youtube
+[Forum](https://forum.phala.network/)
+[Account ufficiale Wechat](https://mp.weixin.qq.com/s/w92n5qczoAvSt4AK2njZXg)
+[Bihu](https://m.bihu.com/article/1529461838?i=27j8xl&c=1&s=1FvsTk)
+[Bilibili](https://space.bilibili.com/518994760?from=search&seid=14275084505874299272)
+[Twitter](https://twitter.com/PhalaNetwork)
+[Medium](https://medium.com/phala-network)
+[Telegram](https://t.me/phalanetwork)
+[Discord](https://discord.gg/zzhfUjU)
+[Youtube](https://www.youtube.com/channel/UCzm2tq2-1geDURldGCG6rpA/videos?view_as=subscriber)
 
 🙋‍♀️🙋‍♂️La Community
-China
+**China**
 Per Nazione
 Yangtze River Delta
 Central China
