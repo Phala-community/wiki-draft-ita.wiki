@@ -1,24 +1,23 @@
 💻Phala Network
-Sito ufficiale
+Trang web chính thức
 PHA
 Testnet
-Tutorial per i nodi
+Hướng dẫn nút
 TEE Mining
-Programma Phala Watchman 
+Chương trình Người theo dõi Phala
 
-📗Informazioni
-Tech Whitepaper
-Whitepaper Economico
-Il team
-Le Phala Weekly
-Video
-La guida al test SGX per la scheda madre
-CPU che supportano i settaggi SGX
-Dispositivi che supportano l'SGX
+📗Thông tin
+Whitepaper kỹ thuật
+Whitepaper nền kinh tế
+Cộng tác viên Mạng Phala
+Tuần báo Phala
+Sách Hướng dẫn Kiểm tra Bo mạch chủ SGX
+CPU hỗ trợ cài đặt SGX
+Thiết bị hỗ trợ SGX
 
-🎴Collegamenti
-Forum
-Account ufficiale Wechat
+🎴Các Liên kết
+Diễn đàn
+Tài khoản Wechat chính thức
 Bihu
 Bilibili
 Twitter
@@ -27,16 +26,18 @@ Telegram
 Discord
 Youtube
 
-🙋‍♀️🙋‍♂️La Community
-China
-Per Nazione
-Yangtze River Delta
-Central China
-Southern China
-Sichuan and Chongqing
+🙋‍♀️🙋‍♂️Cộng đồng
+Trung quốc
 
-Internazionale
-Gruppo Internazionale
-Russia
-Italia
+Nationwide
+Đồng bằng sông Dương Tử
+Trung tâm Trung Quốc
+Miền Nam Trung Quốc
+Tứ Xuyên và Trùng Khánh
+
+Quốc tế
+
+Nhóm Quốc tế
+Nga
+Ý
 Bangladesh
