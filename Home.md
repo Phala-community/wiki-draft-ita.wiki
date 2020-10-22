@@ -1,9 +1,6 @@
 💻Phala Network
-
 Sito ufficiale
-
 PHA
-
 Testnet
 Tutorial per i nodi
 TEE Mining
