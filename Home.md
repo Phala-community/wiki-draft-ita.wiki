@@ -1,3 +1,5 @@
+<div align=center>
+
 💻**Phala Network**
 
 [Sito ufficiale](https://phala.network/) 
