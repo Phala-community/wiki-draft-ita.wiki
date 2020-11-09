@@ -37,8 +37,6 @@ TEE Mining
 
 [Bihu](https://m.bihu.com/article/1529461838?i=27j8xl&c=1&s=1FvsTk)
 
-[Bilibili](https://space.bilibili.com/518994760?from=search&seid=14275084505874299272)
-
 [Twitter](https://twitter.com/PhalaNetwork)
 
 [Medium](https://medium.com/phala-network)
